@@ -1,5 +1,5 @@
 ## XSS
-`'-alert(1)-'`
+`'-alert(1)-'` <br>
 `<img src=1 onerror=alert(1)>`
 
 ## File Traversal
